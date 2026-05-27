@@ -1,0 +1,42 @@
+{
+  "name": "flashcard_app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test-runner.js",
+    "start": "node --exec babel-node ./src/main.js",
+    "dev": "nodemon --exec babel-node ./src/main.js",
+    "seed:users": "node ./src/seeders/userSeeder.js",
+    "seed:products": "node ./src/seeders/productSeeder.js",
+    "seed:shoeorders": "node ./src/seeders/shoeOrderSeeder.js",
+    "seed:all": "node ./src/seeders/userSeeder.js && node ./src/seeders/productSeeder.js && node ./src/seeders/shoeOrderSeeder.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "ejs": "^5.0.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.5.1",
+    "google-auth-library": "^10.6.2",
+    "http-status": "^2.1.0",
+    "joi": "^18.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.6.1",
+    "node-cron": "^4.2.1",
+    "nodemailer": "^8.0.7"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.0",
+    "@babel/node": "^7.29.0",
+    "@babel/preset-env": "^7.29.5",
+    "newman": "^6.2.2",
+    "nodemon": "^3.1.14"
+  }
+}
